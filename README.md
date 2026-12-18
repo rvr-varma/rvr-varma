@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ravi Varma</h1>
+<h1 align="center">Hi 👋, I'm Raja Venkata Ravi Varma</h1>
 
 <h3 align="center">Java Backend Developer | B.Tech CSE Graduate | Aspiring Full Stack Developer</h3>
 
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/rvr_varma">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/raja-venkata-ravi-varma-930527313/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -28,7 +28,7 @@ I believe in continuous learning, experimenting with technologies, and improving
 ```java
 public class Developer {
 
-    String name = "Ravi Varma";
+    String name = "Raja Venkata Ravi Varma";
     String education = "B.Tech - Computer Science and Engineering";
     String university = "Bharat University, Chennai";
 
@@ -50,7 +50,7 @@ public class Developer {
         "Full Stack Development"
     };
 
-    String futureGoal = "Java Full Stack Developer";
+    boolean openToWork = "true";
 }
 ```
 
@@ -112,20 +112,6 @@ public class Developer {
 - Stored Procedures
 - JDBC
 - Relational Database Design
-- Redis
-
-### ☁️ Cloud & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kafka" />
-</p>
-
-- Docker
-- AWS
-- Apache Kafka
-- Application Containerization
-- Cloud Deployment
-- CI/CD Fundamentals
 
 ### 🔧 Development Tools
 
@@ -264,9 +250,7 @@ Building strong analytical and logical thinking through consistent programming p
 | React.js | Frontend development |
 | JavaScript | Modern frontend programming |
 | Docker | Application containerization |
-| Redis | Caching and performance |
 | Apache Kafka | Event-driven architecture |
-| AWS | Cloud computing and deployment |
 | Microservices | Distributed backend architecture |
 | System Design | Scalable application design |
 | JUnit & Mockito | Unit and integration testing |
@@ -298,10 +282,10 @@ I am open to entry-level Java Backend Developer and Java Full Stack Developer op
 I'm always interested in connecting with developers, exploring new technologies, collaborating on projects, and learning from the developer community.
 
 <p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/rvr-varma">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/raja-venkata-ravi-varma-930527313/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
